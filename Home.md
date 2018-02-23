@@ -20,6 +20,12 @@ URL API to [https://api-preprod.lex.pl:443/v4/](https://api-preprod.lex.pl:443/v
 
 JSON potrzebny do narzędzia swagger-codegen znajduje się pod adresem: https://hackaton:hackaton@api-preprod.lex.pl/api-docs?group=API
 
+## Lista losowych dokumentów we wszystkich wersjach
+```
+{
+}
+```
+
 # API IPG
 API pozwala na dostęp do wszystkich danych dostępnych w Informatorze Prawno Gospodarczym WK. Za pomocą API możną np. wyszukać podmioty gospodarcze czy pobrać ich metadane czy treści sprawozdań finansowych.
 
