@@ -24,7 +24,7 @@ API pozwala na dostęp do wszystkich danych dostępnych w Informatorze Prawno Go
 
 [Dokumentacja w formacie Swagger](https://nipg-api-preprod.wolterskluwer.pl/swagger-ui.html ) pozwala testować wywołania metod.
 
-Wywoływanie metod API wymaga podania w polu **Authorization** klucza **magicIdJustForHackaton** pozwalającego na dostęp na czas Hackathonu.
+Wywoływanie metod API wymaga podania w polu **Authorization** klucza **magicIdJustForHackathon** pozwalającego na dostęp na czas Hackathonu.
 
 URL API to [https://nipg-api-preprod.wolterskluwer.pl/v1/](https://nipg-api-preprod.wolterskluwer.pl/v1/)
 
