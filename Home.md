@@ -20,9 +20,150 @@ URL API to [https://api-preprod.lex.pl:443/v4/](https://api-preprod.lex.pl:443/v
 
 JSON potrzebny do narzędzia swagger-codegen znajduje się pod adresem: https://hackaton:hackaton@api-preprod.lex.pl/api-docs?group=API
 
-## Lista losowych dokumentów we wszystkich wersjach
+### Lista losowych dokumentów we wszystkich wersjach
 ```
 {
+}
+```
+
+###Lista losowych dokumentów w aktualnych wersjach
+```
+{
+    "versionBasedOnPit": true
+}
+```
+
+### Lista losowych dokumentów w aktualnych wersjach na dany dzień
+```
+{
+    "versionBasedOnPit": true,
+    "pit": "2015-02-23"
+}
+```
+
+### Zdefiniowana lista pól odpowiedzi
+```
+{
+   "query":{
+      "fields":[
+         "title",
+         "authors",
+         "publisher",
+         "nro",
+         "documentType"
+      ]
+   }
+}
+```
+
+### Pobranie wszystkich wersji danego dokumentu
+```
+{
+  "query": {
+    "filters": [
+      {
+        "eq": "17086198",
+        "field": "nro"
+      }
+    ]
+  }
+}
+```
+
+### Pobranie aktualnej wersji dokumentu
+```
+{
+  "versionBasedOnPit": true,
+  "query": {
+    "filters": [
+      {
+        "eq": "17086198",
+        "field": "nro"
+      }
+    ]
+  }
+}
+```
+
+### Wyszukanie wersji aktu o danym identyfikatorze na określony dzień
+```
+{
+  "query": {
+    "from": 0,
+    "size": 1,
+    "filters": [
+      {
+        "field": "signature",
+        "eq": "Dz.U.1984.5.24"
+      }
+    ]
+  },
+  "versionBasedOnPit": true,
+  "pit": "2015-02-23"
+}
+```
+
+### Wyszukanie podanej frazy w Dz.U. oraz M.P. we wszystkich wersjach dokumentów
+```
+{
+   "query":{
+      "term":"vat",
+      "fields":[
+         "nro",
+         "version",
+         "title",
+         "signature",
+         "authors"
+      ],
+      "from":0,
+      "size":20,
+      "filters":[
+         {
+            "eq":"COMMON_ACT",
+            "field":"documentType"
+         }
+      ]
+   }
+}
+```
+
+### Lista możliwych głównych typów dokumentów z licznościami:
+```
+{
+  "query": {
+    "from": 0,
+    "size": 0
+  },
+  "facet": {
+    "fields": [
+      {
+        "field": "documentMainType"
+      }
+    ]
+  }
+}
+```
+### Lista możliwych typów dokumentów dla głównego typu, których liczność jest większa od 1 (możliwe jest stosowanie w poniższym zapytaniu większej liczby filtrów oraz wyszukiwania po frazie "term")
+```
+{
+   "query":{
+      "from":0,
+      "size":0,
+      "filters":[
+         {
+            "field":"documentMainType",
+            "eq":"ACT"
+         }
+      ]
+   },
+   "facet":{
+      "fields":[
+         {
+            "field":"documentType",
+            "minCount":1
+         }
+      ]
+   }
 }
 ```
 
