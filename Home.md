@@ -20,6 +20,8 @@ URL API to [https://api-preprod.lex.pl:443/v4/](https://api-preprod.lex.pl:443/v
 
 JSON potrzebny do narzędzia swagger-codegen znajduje się pod adresem: https://hackaton:hackaton@api-preprod.lex.pl/api-docs?group=API
 
+## Przykłady 
+
 ### Lista losowych dokumentów we wszystkich wersjach
 ```
 {
