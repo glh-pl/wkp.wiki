@@ -10,12 +10,15 @@ API pozwala na dostęp do wszystkich danych dostępnych w SIP LEX. Za pomocą AP
 
 [Dokumentacja API](http://legalhackathon.pl/API-4.2.pdf) opisuje sposób korzystania i budowania zapytań.
 
-[Dokumentacja w formacie Swagger](https://api-preprod.lex.pl/swagger-ui.html) pozwala testować wywołania metod. Dostęp wymaga zalogowania, login: swagger, hasło: 5PgCaBtx.
+[Dokumentacja w formacie Swagger](https://api-preprod.lex.pl/swagger-ui.html) pozwala testować wywołania metod. Dostęp wymaga zalogowania, login: hackathon, hasło: hackathon.
 
 Wywoływanie metod API wymaga podania w polu **Authorization** klucza **Q4srllJg8CaVCCjUxAW902zd03oC** pozwalającego na dostęp na czas Hackathonu.
 
 URL API to [https://api-preprod.lex.pl:443/v4/](https://api-preprod.lex.pl:443/v4/)
 
+## Swagger-codegen
+
+JSON potrzebny do narzędzia swagger-codegen znajduje się pod adresem: https://hackaton:hackaton@api-preprod.lex.pl/api-docs?group=API
 
 # API IPG
 API pozwala na dostęp do wszystkich danych dostępnych w Informatorze Prawno Gospodarczym WK. Za pomocą API możną np. wyszukać podmioty gospodarcze czy pobrać ich metadane czy treści sprawozdań finansowych.
