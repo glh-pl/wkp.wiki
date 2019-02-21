@@ -170,7 +170,7 @@ JSON potrzebny do narzędzia swagger-codegen znajduje się pod adresem: https://
 ```
 
 # IPG
-[SIP LEX](https://borg.wolterskluwer.pl/Auth/FormAuthPage.ashx?applicationId=NIPG&referer=https%3A%2F%2Fborg.wolterskluwer.pl&onlyCode=true)
+[LEX NIPG](https://borg.wolterskluwer.pl/Auth/FormAuthPage.ashx?applicationId=NIPG&referer=https%3A%2F%2Fborg.wolterskluwer.pl&onlyCode=true)
 
 Kody dostępu można uzyskać u organizatorów. Jeden kod pozwala na jedną jednoczesną sesję. Dostęp do za pomocą kodów może nie działać w trybie "incognito".
 
