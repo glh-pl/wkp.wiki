@@ -1,7 +1,7 @@
 Uczestnicy hackathon-u, w czasie kiedy biorą udział w zmaganiach, mają zapewniony dostęp do SIP LEX, API SIP LEX oraz API IPG.
 
 # SIP LEX
-[SIP LEX](https://borg.wolterskluwer.pl/Auth/FormAuthPage.ashx?applicationId=SelfService&referer=https%3A%2F%2Fborg.wolterskluwer.pl%2Fpreproduction&onlyCode=true)
+[SIP LEX](https://borg.wolterskluwer.pl/Auth/FormAuthPage.ashx?applicationId=SelfService&referer=https%3A%2F%2Fborg.wolterskluwer.pl&onlyCode=true)
 
 Kody dostępu można uzyskać u organizatorów. Jeden kod pozwala na jedną jednoczesną sesję. Dostęp do za pomocą kodów może nie działać w trybie "incognito".
 
@@ -168,6 +168,11 @@ JSON potrzebny do narzędzia swagger-codegen znajduje się pod adresem: https://
    }
 }
 ```
+
+# IPG
+[SIP LEX](https://borg.wolterskluwer.pl/Auth/FormAuthPage.ashx?applicationId=NIPG&referer=https%3A%2F%2Fborg.wolterskluwer.pl&onlyCode=true)
+
+Kody dostępu można uzyskać u organizatorów. Jeden kod pozwala na jedną jednoczesną sesję. Dostęp do za pomocą kodów może nie działać w trybie "incognito".
 
 # API IPG
 API pozwala na dostęp do wszystkich danych dostępnych w Informatorze Prawno Gospodarczym WK. Za pomocą API możną np. wyszukać podmioty gospodarcze czy pobrać ich metadane czy treści sprawozdań finansowych.
