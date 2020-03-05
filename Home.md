@@ -8,7 +8,7 @@ Kody dostępu można uzyskać u organizatorów. Jeden kod pozwala na jedną jedn
 # API SIP LEX
 API pozwala na dostęp do wszystkich danych dostępnych w SIP LEX. Za pomocą API możną np. wyszukać dokumenty czy pobrać ich metadane oraz treść.
 
-[Dokumentacja API](http://legalhackathon.pl/API-4.2.pdf) opisuje sposób korzystania i budowania zapytań.
+[Dokumentacja API](https://drive.google.com/folderview?id=0B2juAexeWHXASDgzSzd2bHhLR2M&usp=sharing) opisuje sposób korzystania i budowania zapytań.
 
 [Dokumentacja w formacie Swagger](https://api-preprod.lex.pl/swagger-ui.html) pozwala testować wywołania metod. Dostęp wymaga zalogowania, login: **hackathon**, hasło: **hackathon**.
 
