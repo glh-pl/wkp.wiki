@@ -28,7 +28,7 @@ JSON potrzebny do narzędzia swagger-codegen znajduje się pod adresem: https://
 }
 ```
 
-###Lista losowych dokumentów w aktualnych wersjach
+### Lista losowych dokumentów w aktualnych wersjach
 ```
 {
     "versionBasedOnPit": true
