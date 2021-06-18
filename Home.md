@@ -10,7 +10,7 @@ API pozwala na dostęp do wszystkich danych dostępnych w SIP LEX. Za pomocą AP
 
 [Dokumentacja API](https://drive.google.com/folderview?id=0B2juAexeWHXASDgzSzd2bHhLR2M&usp=sharing) opisuje sposób korzystania i budowania zapytań.
 
-[Dokumentacja w formacie Swagger](https://api-preprod.lex.pl/swagger-ui/) pozwala testować wywołania metod. Dostęp wymaga zalogowania, login: **hackathon**, hasło: **hackathon**.
+[Dokumentacja w formacie Swagger](https://api-preprod.lex.pl/swagger-ui/) pozwala testować wywołania metod. Dostęp nie wymaga zalogowania.
 
 URL API to [https://api-preprod.lex.pl:443/v4/](https://api-preprod.lex.pl:443/v4/)
 
