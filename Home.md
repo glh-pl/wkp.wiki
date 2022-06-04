@@ -179,7 +179,7 @@ API pozwala na dostęp do wszystkich danych dostępnych w Informatorze Prawno Go
 
 [Dokumentacja API](https://docs.google.com/document/d/1HXUDd_n6zU3_Dq1SzD1ZSHt0bUSva3Yy1grGLoPXyZc/edit#heading=h.gjdgxs) opisuje sposób korzystania i budowania zapytań.
 
-[Dokumentacja w formacie Swagger](https://nipg-api-preprod.lex.pl/swagger-ui.html) pozwala testować wywołania metod.
+[Dokumentacja w formacie Swagger](https://nipg-api-preprod.lex.pl/swagger-ui/) pozwala testować wywołania metod.
 
 URL API to [https://nipg-api-preprod.lex.pl/v1/](https://nipg-api-preprod.lex.pl/v1/)
 
