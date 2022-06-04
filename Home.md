@@ -14,7 +14,7 @@ API pozwala na dostęp do wszystkich danych dostępnych w SIP LEX. Za pomocą AP
 
 URL API to [https://api-preprod.lex.pl:443/v4/](https://api-preprod.lex.pl:443/v4/)
 
-Wywoływanie metod API wymaga podania w polu **Authorization** klucza **Q4srllJg8CaVCCjUxAW902zd03oC** pozwalającego na dostęp na czas Hackathonu.
+Wywoływanie metod API wymaga podania w polu **Authorization** klucza **GLH_Q4srllJg8CaVCCjUxAW902zd03oC** pozwalającego na dostęp na czas Hackathonu.
 
 ## Swagger-codegen
 
@@ -183,7 +183,7 @@ API pozwala na dostęp do wszystkich danych dostępnych w Informatorze Prawno Go
 
 URL API to [https://nipg-api-preprod.lex.pl/v1/](https://nipg-api-preprod.lex.pl/v1/)
 
-Wywoływanie metod API wymaga podania w polu **Authorization** klucza **sTnE9PQ375EVuRP79xUVK74NOsg7** pozwalającego na dostęp na czas Hackathonu.
+Wywoływanie metod API wymaga podania w polu **Authorization** klucza **GLH_sTnE9PQ375EVuRP79xUVK74NOsg7** pozwalającego na dostęp na czas Hackathonu.
 
 
 # Pomoc
