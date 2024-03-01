@@ -8,11 +8,11 @@ Kody dostępu można uzyskać u organizatorów. Jeden kod pozwala na jedną jedn
 # API SIP LEX
 API pozwala na dostęp do wszystkich danych dostępnych w SIP LEX. Za pomocą API możną np. wyszukać dokumenty czy pobrać ich metadane oraz treść.
 
-[Dokumentacja API](https://drive.google.com/folderview?id=0B2juAexeWHXASDgzSzd2bHhLR2M&usp=sharing) opisuje sposób korzystania i budowania zapytań.
+[Dokumentacja API](https://github.com/glh-pl/wkp/blob/master/Dokumentacja%20API_v4.7.pdf) opisuje sposób korzystania i budowania zapytań.
 
-[Dokumentacja w formacie Swagger](https://api-preprod.lex.pl/swagger-ui/) pozwala testować wywołania metod. Dostęp nie wymaga zalogowania.
+[Dokumentacja w formacie Swagger](https://api-preprod.lex.pl/swagger-ui/index.html) pozwala testować wywołania metod. Dostęp nie wymaga zalogowania.
 
-URL API to [https://api-preprod.lex.pl:443/v4/](https://api-preprod.lex.pl:443/v4/)
+URL API to [https://api-preprod.lex.pl/v4/](https://api-preprod.lex.pl/v4)
 
 Wywoływanie metod API wymaga podania w polu **Authorization** klucza **GLH_Q4srllJg8CaVCCjUxAW902zd03oC** pozwalającego na dostęp na czas Hackathonu.
 
@@ -177,7 +177,7 @@ Kody dostępu można uzyskać u organizatorów. Jeden kod pozwala na jedną jedn
 # API IPG
 API pozwala na dostęp do wszystkich danych dostępnych w Informatorze Prawno Gospodarczym WK. Za pomocą API możną np. wyszukać podmioty gospodarcze czy pobrać ich metadane czy treści sprawozdań finansowych.
 
-[Dokumentacja API](https://docs.google.com/document/d/1HXUDd_n6zU3_Dq1SzD1ZSHt0bUSva3Yy1grGLoPXyZc/edit#heading=h.gjdgxs) opisuje sposób korzystania i budowania zapytań.
+[Dokumentacja API](https://github.com/glh-pl/wkp/blob/master/Dokumentacja%20IPGAPI_v31.pdf) opisuje sposób korzystania i budowania zapytań.
 
 [Dokumentacja w formacie Swagger](https://nipg-api-preprod.lex.pl/swagger-ui/) pozwala testować wywołania metod.
 
