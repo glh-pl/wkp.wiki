@@ -171,10 +171,6 @@ Poniżej znajdują się przykładowe body dla zapytania POST do endpoint-a https
 }
 ```
 
-# IPG
-[LEX NIPG](https://borg.wolterskluwer.pl/Auth/FormAuthPage.ashx?applicationId=NIPG&referer=https%3A%2F%2Fborg.wolterskluwer.pl)
-
-Kody dostępu można uzyskać u organizatorów. Jeden kod pozwala na jedną jednoczesną sesję. Dostęp do za pomocą kodów może nie działać w trybie "incognito".
 
 # API IPG
 API pozwala na dostęp do wszystkich danych dostępnych w Informatorze Prawno Gospodarczym WK. Za pomocą API możną np. wyszukać podmioty gospodarcze czy pobrać ich metadane czy treści sprawozdań finansowych.
