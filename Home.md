@@ -1,7 +1,7 @@
 Uczestnicy hackathon-u, w czasie kiedy biorą udział w zmaganiach, mają zapewniony dostęp do SIP LEX, API SIP LEX oraz API IPG.
 
 # SIP LEX
-[SIP LEX](https://borg.wolterskluwer.pl/Auth/FormAuthPage.ashx?applicationId=SelfService&referer=https%3A%2F%2Fborg.wolterskluwer.pl&onlyCode=true)
+[SIP LEX](https://borg.wolterskluwer.pl/Auth/FormAuthPage.ashx?applicationId=SelfService&referer=https%3A%2F%2Fborg.wolterskluwer.pl)
 
 Kody dostępu można uzyskać u organizatorów. Jeden kod pozwala na jedną jednoczesną sesję. Dostęp do za pomocą kodów może nie działać w trybie "incognito".
 
@@ -171,7 +171,7 @@ Poniżej znajdują się przykładowe body dla zapytania POST do endpoint-a https
 ```
 
 # IPG
-[LEX NIPG](https://borg.wolterskluwer.pl/Auth/FormAuthPage.ashx?applicationId=NIPG&referer=https%3A%2F%2Fborg.wolterskluwer.pl&onlyCode=true)
+[LEX NIPG](https://borg.wolterskluwer.pl/Auth/FormAuthPage.ashx?applicationId=NIPG&referer=https%3A%2F%2Fborg.wolterskluwer.pl)
 
 Kody dostępu można uzyskać u organizatorów. Jeden kod pozwala na jedną jednoczesną sesję. Dostęp do za pomocą kodów może nie działać w trybie "incognito".
 
